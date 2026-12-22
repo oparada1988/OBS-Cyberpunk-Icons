@@ -1,0 +1,479 @@
+{
+  "id": "com_oparada_ObsCyberpunkIcons",
+  "name": "OBS Night City 2077",
+  "version": "1.0.0",
+  "author": "oparada1988",
+  "license": "GPL-3.0-or-later",
+  "type": "icon_pack",
+  "scope": "plugin",
+  "target_plugin": "com_oparada_BallistaOBS",
+  "target_plugin_name": "OBS Studio",
+  "animated": true,
+  "description": "Cyberpunk 2077 tactical HUD icon theme for Ballista OBS Studio featuring chamfered Night City armor plates, Cyber Yellow / Net Cyan / Hot Red glow, calm standby keys, and staggered 32-bit lossless animated VHS video-glitch active keys.",
+  "preview": "assets/icon.png",
+  "icons": [
+    {
+      "id": "stream_idle",
+      "name": "Stream \u2014 Offline",
+      "file": "icons/stream_idle.png",
+      "slot": "stream.idle",
+      "tags": [
+        "obs",
+        "cyberpunk",
+        "stream",
+        "standby"
+      ],
+      "animated": false
+    },
+    {
+      "id": "stream_active",
+      "name": "Stream \u2014 LIVE (Glitch)",
+      "file": "icons/stream_active.webp",
+      "slot": "stream.live",
+      "tags": [
+        "obs",
+        "cyberpunk",
+        "stream",
+        "active",
+        "animated",
+        "glitch"
+      ],
+      "animated": true
+    },
+    {
+      "id": "record_idle",
+      "name": "Record \u2014 Standby",
+      "file": "icons/record_idle.png",
+      "slot": "record.idle",
+      "tags": [
+        "obs",
+        "cyberpunk",
+        "record",
+        "standby"
+      ],
+      "animated": false
+    },
+    {
+      "id": "record_active",
+      "name": "Record \u2014 REC (Glitch)",
+      "file": "icons/record_active.webp",
+      "slot": "record.active",
+      "tags": [
+        "obs",
+        "cyberpunk",
+        "record",
+        "active",
+        "animated",
+        "glitch"
+      ],
+      "animated": true
+    },
+    {
+      "id": "pause_idle",
+      "name": "Record Pause \u2014 Active",
+      "file": "icons/pause_idle.png",
+      "slot": "pause.idle",
+      "tags": [
+        "obs",
+        "cyberpunk",
+        "pause",
+        "standby"
+      ],
+      "animated": false
+    },
+    {
+      "id": "pause_active",
+      "name": "Record Pause \u2014 Paused (Glitch)",
+      "file": "icons/pause_active.webp",
+      "slot": "pause.active",
+      "tags": [
+        "obs",
+        "cyberpunk",
+        "pause",
+        "active",
+        "animated",
+        "glitch"
+      ],
+      "animated": true
+    },
+    {
+      "id": "mic_idle",
+      "name": "Mic Audio \u2014 Mic On",
+      "file": "icons/mic_idle.png",
+      "slot": "mic.unmuted",
+      "tags": [
+        "obs",
+        "cyberpunk",
+        "mic",
+        "standby"
+      ],
+      "animated": false
+    },
+    {
+      "id": "mic_active",
+      "name": "Mic Audio \u2014 Muted (Glitch)",
+      "file": "icons/mic_active.webp",
+      "slot": "mic.muted",
+      "tags": [
+        "obs",
+        "cyberpunk",
+        "mic",
+        "active",
+        "animated",
+        "glitch"
+      ],
+      "animated": true
+    },
+    {
+      "id": "audio_idle",
+      "name": "Desktop Audio \u2014 Audio On",
+      "file": "icons/audio_idle.png",
+      "slot": "audio.unmuted",
+      "tags": [
+        "obs",
+        "cyberpunk",
+        "audio",
+        "standby"
+      ],
+      "animated": false
+    },
+    {
+      "id": "audio_active",
+      "name": "Desktop Audio \u2014 Muted (Glitch)",
+      "file": "icons/audio_active.webp",
+      "slot": "audio.muted",
+      "tags": [
+        "obs",
+        "cyberpunk",
+        "audio",
+        "active",
+        "animated",
+        "glitch"
+      ],
+      "animated": true
+    },
+    {
+      "id": "scene_idle",
+      "name": "Scene Switcher \u2014 Scene",
+      "file": "icons/scene_idle.png",
+      "slot": "scene.idle",
+      "tags": [
+        "obs",
+        "cyberpunk",
+        "scene",
+        "standby"
+      ],
+      "animated": false
+    },
+    {
+      "id": "scene_active",
+      "name": "Scene Switcher \u2014 Program (Glitch)",
+      "file": "icons/scene_active.webp",
+      "slot": "scene.program",
+      "tags": [
+        "obs",
+        "cyberpunk",
+        "scene",
+        "active",
+        "animated",
+        "glitch"
+      ],
+      "animated": true
+    },
+    {
+      "id": "source_idle",
+      "name": "Source Visibility \u2014 Hidden",
+      "file": "icons/source_idle.png",
+      "slot": "source.hidden",
+      "tags": [
+        "obs",
+        "cyberpunk",
+        "source",
+        "standby"
+      ],
+      "animated": false
+    },
+    {
+      "id": "source_active",
+      "name": "Source Visibility \u2014 Visible (Glitch)",
+      "file": "icons/source_active.webp",
+      "slot": "source.visible",
+      "tags": [
+        "obs",
+        "cyberpunk",
+        "source",
+        "active",
+        "animated",
+        "glitch"
+      ],
+      "animated": true
+    },
+    {
+      "id": "replay_idle",
+      "name": "Replay Buffer \u2014 Off",
+      "file": "icons/replay_idle.png",
+      "slot": "replay.idle",
+      "tags": [
+        "obs",
+        "cyberpunk",
+        "replay",
+        "standby"
+      ],
+      "animated": false
+    },
+    {
+      "id": "replay_active",
+      "name": "Replay Buffer \u2014 Clip On (Glitch)",
+      "file": "icons/replay_active.webp",
+      "slot": "replay.active",
+      "tags": [
+        "obs",
+        "cyberpunk",
+        "replay",
+        "active",
+        "animated",
+        "glitch"
+      ],
+      "animated": true
+    },
+    {
+      "id": "chapter_idle",
+      "name": "Chapter Marker \u2014 Chapter",
+      "file": "icons/chapter_idle.png",
+      "slot": "chapter.idle",
+      "tags": [
+        "obs",
+        "cyberpunk",
+        "chapter",
+        "standby"
+      ],
+      "animated": false
+    },
+    {
+      "id": "chapter_active",
+      "name": "Chapter Marker \u2014 Marked! (Glitch)",
+      "file": "icons/chapter_active.webp",
+      "slot": "chapter.active",
+      "tags": [
+        "obs",
+        "cyberpunk",
+        "chapter",
+        "active",
+        "animated",
+        "glitch"
+      ],
+      "animated": true
+    },
+    {
+      "id": "vcam_idle",
+      "name": "Virtual Camera \u2014 Cam Off",
+      "file": "icons/vcam_idle.png",
+      "slot": "vcam.idle",
+      "tags": [
+        "obs",
+        "cyberpunk",
+        "vcam",
+        "standby"
+      ],
+      "animated": false
+    },
+    {
+      "id": "vcam_active",
+      "name": "Virtual Camera \u2014 Cam Live (Glitch)",
+      "file": "icons/vcam_active.webp",
+      "slot": "vcam.active",
+      "tags": [
+        "obs",
+        "cyberpunk",
+        "vcam",
+        "active",
+        "animated",
+        "glitch"
+      ],
+      "animated": true
+    },
+    {
+      "id": "studio_idle",
+      "name": "Studio & Transition \u2014 Studio",
+      "file": "icons/studio_idle.png",
+      "slot": "studio.idle",
+      "tags": [
+        "obs",
+        "cyberpunk",
+        "studio",
+        "standby"
+      ],
+      "animated": false
+    },
+    {
+      "id": "studio_active",
+      "name": "Studio & Transition \u2014 Cut Live (Glitch)",
+      "file": "icons/studio_active.webp",
+      "slot": "studio.active",
+      "tags": [
+        "obs",
+        "cyberpunk",
+        "studio",
+        "active",
+        "animated",
+        "glitch"
+      ],
+      "animated": true
+    },
+    {
+      "id": "media_idle",
+      "name": "Media Source \u2014 Stopped",
+      "file": "icons/media_idle.png",
+      "slot": "media.stopped",
+      "tags": [
+        "obs",
+        "cyberpunk",
+        "media",
+        "standby"
+      ],
+      "animated": false
+    },
+    {
+      "id": "media_active",
+      "name": "Media Source \u2014 Playing (Glitch)",
+      "file": "icons/media_active.webp",
+      "slot": "media.playing",
+      "tags": [
+        "obs",
+        "cyberpunk",
+        "media",
+        "active",
+        "animated",
+        "glitch"
+      ],
+      "animated": true
+    },
+    {
+      "id": "filter_idle",
+      "name": "Source Filter \u2014 FX Off",
+      "file": "icons/filter_idle.png",
+      "slot": "filter.disabled",
+      "tags": [
+        "obs",
+        "cyberpunk",
+        "filter",
+        "standby"
+      ],
+      "animated": false
+    },
+    {
+      "id": "filter_active",
+      "name": "Source Filter \u2014 FX Active (Glitch)",
+      "file": "icons/filter_active.webp",
+      "slot": "filter.enabled",
+      "tags": [
+        "obs",
+        "cyberpunk",
+        "filter",
+        "active",
+        "animated",
+        "glitch"
+      ],
+      "animated": true
+    },
+    {
+      "id": "screenshot_idle",
+      "name": "Screenshot \u2014 Capture",
+      "file": "icons/screenshot_idle.png",
+      "slot": "screenshot.idle",
+      "tags": [
+        "obs",
+        "cyberpunk",
+        "screenshot",
+        "standby"
+      ],
+      "animated": false
+    },
+    {
+      "id": "screenshot_active",
+      "name": "Screenshot \u2014 Snap! (Glitch)",
+      "file": "icons/screenshot_active.webp",
+      "slot": "screenshot.active",
+      "tags": [
+        "obs",
+        "cyberpunk",
+        "screenshot",
+        "active",
+        "animated",
+        "glitch"
+      ],
+      "animated": true
+    },
+    {
+      "id": "collection_idle",
+      "name": "Collection / Profile \u2014 Profile",
+      "file": "icons/collection_idle.png",
+      "slot": "collection.idle",
+      "tags": [
+        "obs",
+        "cyberpunk",
+        "collection",
+        "standby"
+      ],
+      "animated": false
+    },
+    {
+      "id": "collection_active",
+      "name": "Collection / Profile \u2014 Active (Glitch)",
+      "file": "icons/collection_active.webp",
+      "slot": "collection.active",
+      "tags": [
+        "obs",
+        "cyberpunk",
+        "collection",
+        "active",
+        "animated",
+        "glitch"
+      ],
+      "animated": true
+    },
+    {
+      "id": "stats_idle",
+      "name": "OBS Live Stats \u2014 Stats",
+      "file": "icons/stats_idle.png",
+      "slot": "stats.idle",
+      "tags": [
+        "obs",
+        "cyberpunk",
+        "stats",
+        "standby"
+      ],
+      "animated": false
+    },
+    {
+      "id": "stats_active",
+      "name": "OBS Live Stats \u2014 60 FPS (Glitch)",
+      "file": "icons/stats_active.webp",
+      "slot": "stats.active",
+      "tags": [
+        "obs",
+        "cyberpunk",
+        "stats",
+        "active",
+        "animated",
+        "glitch"
+      ],
+      "animated": true
+    },
+    {
+      "id": "scene_preview",
+      "name": "Scene Switcher \u2014 Preview (Glitch)",
+      "file": "icons/scene_preview.webp",
+      "slot": "scene.preview",
+      "tags": [
+        "obs",
+        "cyberpunk",
+        "scene",
+        "preview",
+        "animated",
+        "glitch"
+      ],
+      "animated": true
+    }
+  ]
+}
