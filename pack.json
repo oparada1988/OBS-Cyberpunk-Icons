@@ -1,7 +1,7 @@
 {
   "id": "com_oparada_ObsCyberpunkIcons",
   "name": "OBS Night City 2077",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "author": "oparada1988",
   "license": "GPL-3.0-or-later",
   "type": "icon_pack",
@@ -475,5 +475,18 @@
       ],
       "animated": true
     }
-  ]
+  ],
+  "theme_style": {
+    "frame": "cyberpunk_hud",
+    "bg_top": "#0E121C",
+    "bg_bottom": "#080B12",
+    "border": "#FCEE0A",
+    "accent": "#FCEE0A",
+    "accent_secondary": "#00F0FF",
+    "muted_accent": "#FF2A6D",
+    "text_primary": "#F4F8FF",
+    "text_secondary": "#94D2E0",
+    "scanlines": true,
+    "hud_prefix": "SYS //"
+  }
 }
